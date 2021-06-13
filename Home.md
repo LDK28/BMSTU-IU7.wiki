@@ -1,7 +1,7 @@
 Welcome to the BMSTU-IU7 wiki!
 
 There is exam materials here!
-
+|Экзамены |
 |---------|
 |1 Семестр|
 |---------|
@@ -10,4 +10,4 @@ There is exam materials here!
 |3 Семестр|
 |---------|
 |4 Семестр|
-|---------|
+|[Компьютерная графика]() |
