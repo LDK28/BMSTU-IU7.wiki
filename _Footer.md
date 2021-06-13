@@ -1,1 +1,1 @@
-[Вернуться на главную страницу](https://github.com/LDK28/BMSTU-IU7/wiki/Компьютерная-графика)
+[Вернуться на главную страницу](https://github.com/LDK28/BMSTU-IU7/wiki)
